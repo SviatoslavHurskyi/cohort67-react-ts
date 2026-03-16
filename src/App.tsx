@@ -8,6 +8,11 @@ import LogIn from "pages/EmployeeApp/LogIn/LogIn";
 import ContactUs from "pages/EmployeeApp/ContactUs/ContactUs";
 import GlobalStyles from "styles/GlobalStyles";
 
+import Clients from "pages/Clients/Clients";
+import Apple from "pages/Clients/Apple/Apple";
+import Facebook from "pages/Clients/Facebook/Facebook";
+import Google from "pages/Clients/Google/Google";
+
 // Homeworks
 import Homework_06 from "./homeworks/Homework_06/Homework_06";
 import Homewwork_07 from "homeworks/Homework_07/Homework_07";
@@ -35,7 +40,11 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/login" element={<LogIn />} />
           <Route path="/contactUs" element={<ContactUs />} />
-          <Route path="*" element="Page Not Found"/>
+          <Route path="/clients" element={<Clients />} />
+          <Route path="*" element="Page Not Found" />
+          <Route path="/clients/apple" element={<Apple />} />
+          <Route path="/clients/facebook" element={<Facebook />} />
+          <Route path="/clients/google" element={<Google />} />
         </Routes>
       </Layout>
       {/* Homeworks */}
